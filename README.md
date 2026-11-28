@@ -66,7 +66,9 @@ On Omarchy, Omamail follows the Omarchy font settings, so the whole window (text
 base-size = 14
 ```
 
-The change applies without a restart. Elsewhere the base size is 14. To enlarge only the message body, use `Ctrl+=` / `Ctrl+-` / `Ctrl+0` in the reader; the zoom is remembered.
+The change applies without a restart. Elsewhere the base size is 14. To size Omamail apart from the bar and the shell's panels, start it with `OMAMAIL_BASE_SIZE` (points, 8 to 32), for example `OMAMAIL_BASE_SIZE=12 omamail-app`; it replaces `base-size` for this app only, also off Omarchy.
+
+To enlarge only the message body, use `Ctrl+=` / `Ctrl+-` / `Ctrl+0` in the reader; the zoom is remembered.
 
 ## Help and contributing
 
